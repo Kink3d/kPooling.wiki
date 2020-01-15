@@ -1,6 +1,4 @@
-[Wiki](https://github.com/Kink3d/kPooling/wiki/Scripting-API) > Getting started
-
-# Description
+## Description
 This page explains how to get started using kPooling. This tool is API only and assumes some previous programming experience. For more information on how to use kPooling see [Scripting API](https://github.com/Kink3d/kPooling/wiki/Scripting-API).
 
 ## Instructions
