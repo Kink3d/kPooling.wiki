@@ -3,7 +3,7 @@
 
 ## Welcome to kPooling!
 
-This page explains how the functionality behind kPoolingworks.
+This page explains how the functionality behind kPooling works.
 
 ![alt text](https://github.com/Kink3d/kPooling/wiki/Images/Diagram00.png?raw=true)
 _Data diagram for kPooling._
