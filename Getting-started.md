@@ -3,7 +3,7 @@
 
 ## Welcome to kPooling!
 
-This page explains how to get started using kPooling. This tool is API only and assumes some previous programming experience. For more information on how to use kPooling see [Scripting API](https://github.com/Kink3d/kPooling/wiki/Scripting-API).
+This page explains how to get started using kPooling in your project. This tool is API only and assumes some previous programming experience. For more information on how to use kPooling see [Scripting API](https://github.com/Kink3d/kPooling/wiki/Scripting-API).
 
 ## Installing kPooling
 kPooling is a package. Using this tool requires manual modification of your project's package manifest.
